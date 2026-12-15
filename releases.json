@@ -21,369 +21,351 @@
       "project": "pdi-openlineage-plugin-ee",
       "version": "0.8.0",
       "build": "377",
-      "date": "2026-11-23",
+      "date": "2026-12-14",
       "components": 333,
       "zip": {
         "path": "reports/openlineage-plugin/sbom-pdi-openlineage-plugin-ee-main-0.8.0-377.zip",
-        "size": 1065884,
-        "sha256": "b2bd8ea5d77745e3000bc09a745a7dcebfa52fd3eee3f123c2b693126fdb4b83"
+        "size": 1069985,
+        "sha256": "00cfb56fbce842c9972d17a7e64e935d82f521c5b308c041d018af644444fda2"
       },
       "pdf": {
         "path": "reports/openlineage-plugin/sbom-pdi-openlineage-plugin-ee-main-0.8.0-377.pdf",
-        "size": 231422,
-        "sha256": "fdbdb2070d89b649196943dcbfbee947ba792259b76d787270f5f88a056a27d0"
+        "size": 231395,
+        "sha256": "f0b2b421fa61d3f60cd35eef47bae43b0c8d36a573ce2e45d1c884912f2cca3f"
       },
       "source": {
         "build_name": "pdi-openlineage-plugin-ee-main",
         "build_number": "0.8.0-377",
-        "run_url": "https://github.com/pentaho/pdia-security/actions/runs/45186103081",
-        "commit": "a5f00df1aaaf6f095c24a86ec62382898eb11ab1",
-        "sbom_sha256": "a7421d31e1762fe6b8f1ccb3582c1729953bf4db226405e57608f49ddacd1cf6"
+        "sbom_sha256": "63be718391a4d4d6bc99f6c2a628543bf6de27cf69c83a0672075253ed796c19"
       }
     },
     {
       "project": "pdi-openlineage-plugin-ee",
       "version": "0.7.1",
       "build": "353",
-      "date": "2026-07-14",
-      "components": 84,
+      "date": "2026-12-14",
+      "components": 318,
       "zip": {
-        "path": "reports/openlineage-plugin/sbom-pdi-openlineage-plugin-0.7.1-353.zip",
-        "size": 101444,
-        "sha256": "abbee06735594407938473df3d9ae4b7e4e89fcfb60051592e4c318eb808ca33"
+        "path": "reports/openlineage-plugin/sbom-pdi-openlineage-plugin-ee-release-0.7-0.7.1-353.zip",
+        "size": 1070771,
+        "sha256": "fedc728ee99abf52ae88611ad49884c5b7bb1ac7d1c859602ea4a3acd27658fb"
       },
       "pdf": {
-        "path": "reports/openlineage-plugin/sbom-pdi-openlineage-plugin-0.7.1-353.pdf",
-        "size": 53916,
-        "sha256": "7bd9c1acb89dc19daa197d80c21b9e79e301e7f38d5fceae1f0da95331a50bfa"
+        "path": "reports/openlineage-plugin/sbom-pdi-openlineage-plugin-ee-release-0.7-0.7.1-353.pdf",
+        "size": 227635,
+        "sha256": "bfc815ee9e9e3a1fad161ec04558d529b764df108fdfc580a84d45381dacc078"
       }
     },
     {
       "project": "pdi-openlineage-plugin-ee",
       "version": "0.7.0",
       "build": "292",
-      "date": "2026-04-30",
-      "components": 293,
+      "date": "2026-12-14",
+      "components": 285,
       "zip": {
         "path": "reports/openlineage-plugin/sbom-pdi-openlineage-plugin-ee-main-0.7.0-292.zip",
-        "size": 1605619,
-        "sha256": "3ade98c04dd497852e2f2be1111e49be65a2c4dea28e82413f999931f383f516"
+        "size": 906646,
+        "sha256": "3625d46136985c3be48042f296de67a4403b093a45d0de25b7ad5aaca7aa62af"
       },
       "pdf": {
         "path": "reports/openlineage-plugin/sbom-pdi-openlineage-plugin-ee-main-0.7.0-292.pdf",
-        "size": 194090,
-        "sha256": "78e5dd716a8942d1bc9a889b965866100319fd93c94bee831d4097cef7de3b9b"
+        "size": 214709,
+        "sha256": "5f51ad8cbcf45baf88a84d445bd1b21bcc2e9e2e055457f8b34cb6f47344af75"
       }
     },
     {
       "project": "pdi-plugin-salesforce-ee",
       "version": "1.0.0",
       "build": "28",
-      "date": "2026-11-20",
+      "date": "2026-12-14",
       "components": 216,
       "zip": {
         "path": "reports/salesforce-plugin/sbom-pdi-plugin-salesforce-ee-main-1.0.0-28.zip",
-        "size": 629419,
-        "sha256": "f487faefe5d42062c260a576d2b54cf99cdc431f06b78e08317120189833eed8"
+        "size": 733450,
+        "sha256": "66f6f34609bdce0bd3439d9ff6fb423ff901d4c8cd1c14b81bd867ab4e207974"
       },
       "pdf": {
         "path": "reports/salesforce-plugin/sbom-pdi-plugin-salesforce-ee-main-1.0.0-28.pdf",
-        "size": 199563,
-        "sha256": "9f573ed3f16c348526c4bed5cf77ad8d526311345968d61a1e8d4c29f669e8eb"
+        "size": 180399,
+        "sha256": "2400053ba1244c73c25135ed7e64a14ef78ee7173aad5a58020ba99c8afdfc22"
       },
       "source": {
         "build_name": "pdi-plugin-salesforce-ee-main",
         "build_number": "1.0.0-28",
-        "run_url": "https://github.com/pentaho/pdia-security/actions/runs/44754056319",
-        "commit": "a5f00df1aaaf6f095c24a86ec62382898eb11ab1",
-        "sbom_sha256": "e861bf63b61278ef76f6bcc1da510839e170199770eb4e425715c56d819c6195"
+        "sbom_sha256": "8bc19c030b998324c56464edf2d3290305199aa55b4bf24825e27fd6962aa986"
       }
     },
     {
       "project": "pdia",
       "version": "11.0.0.4",
       "build": "338",
-      "date": "2026-11-20",
-      "components": 2520,
+      "date": "2026-12-15",
+      "components": 2539,
       "zip": {
         "path": "reports/pentaho-suite/sbom-pdia-11.0-11.0.0.4-338.zip",
-        "size": 5358386,
-        "sha256": "ae1987e7658a49e38823fa78f41c50d10cbb92eab36cba884fe36dc005c49b4f"
+        "size": 5611786,
+        "sha256": "3364b3ca78cb42b31a8ba44476c9907220e90ffa990e0a427e8ed4d39486e306"
       },
       "pdf": {
         "path": "reports/pentaho-suite/sbom-pdia-11.0-11.0.0.4-338.pdf",
-        "size": 600189,
-        "sha256": "157bd317a56d36a7eeca393af72148870b0ee26611b8ef2b7eea0bbeffa37052"
+        "size": 603676,
+        "sha256": "5e096c0d8972fd2a2b69cce7f303afe03386b75be8915801a9e92b85c8287569"
       },
       "source": {
         "build_name": "pdia-11.0",
         "build_number": "11.0.0.4-338",
-        "run_url": "https://github.com/pentaho/pdia-security/actions/runs/44743069456",
-        "commit": "abf1743a068713780136dca77ee09e17d68a094d",
-        "sbom_sha256": "413dc7a1684fef3032197707e1c90ba8cf1a1418b09ca998631de778ac427774"
+        "sbom_sha256": "a973f59f71b2429f8655001fceb4777e0d84db30d17bf7baa8264ab662713065"
       }
     },
     {
       "project": "pdia",
       "version": "11.0.0.3",
       "build": "312",
-      "date": "2026-10-07",
-      "components": 2281,
+      "date": "2026-12-15",
+      "components": 2293,
       "zip": {
         "path": "reports/pentaho-suite/sbom-pdia-11.0-11.0.0.3-312.zip",
-        "size": 5811096,
-        "sha256": "ca03c48d4b1ab134432a9a8b27d9374177993a0fc763b504f6096e6bf144699b"
+        "size": 5319479,
+        "sha256": "5e98a03ff04e0a1079b564d143383ffc8276ccc742746daaa7043af2adf76b2a"
       },
       "pdf": {
         "path": "reports/pentaho-suite/sbom-pdia-11.0-11.0.0.3-312.pdf",
-        "size": 585083,
-        "sha256": "1d55320cc4cc824c89d465f02ea0f193b411c2888a61c45ab36b3e2f46033841"
+        "size": 568930,
+        "sha256": "65e79139224e8cd03d0f37669153a61c816da604b2c43adf08843943a9ef2d24"
       }
     },
     {
       "project": "pdia",
       "version": "11.0.0.2",
       "build": "294",
-      "date": "2026-09-17",
-      "components": 2281,
+      "date": "2026-12-15",
+      "components": 2305,
       "zip": {
         "path": "reports/pentaho-suite/sbom-pdia-11.0-11.0.0.2-294.zip",
-        "size": 6817441,
-        "sha256": "40b2dccf2535bc63b6ec053410038cedb7b95130621541b03e67878dace839ed"
+        "size": 5458362,
+        "sha256": "b5a3d78d327d2ff44676bd64b14240d3ebe2de882666e646c623ef489a4e6246"
       },
       "pdf": {
         "path": "reports/pentaho-suite/sbom-pdia-11.0-11.0.0.2-294.pdf",
-        "size": 587802,
-        "sha256": "9b52599bfc51be8b16dba540446893ea57222031be3f9f4c7016b7844b6b8de3"
+        "size": 573160,
+        "sha256": "a1957432119a53fe75d5db5de66100756bdfd8c30e9f47cb42a3e6bfc77ca792"
       }
     },
     {
       "project": "pdia",
       "version": "11.0.0.1",
       "build": "259",
-      "date": "2026-09-17",
-      "components": 2299,
+      "date": "2026-12-14",
+      "components": 2312,
       "zip": {
         "path": "reports/pentaho-suite/sbom-pdia-11.0-11.0.0.1-259.zip",
-        "size": 6357170,
-        "sha256": "6ea49fa5bb300ae7dce484f4fc3337927fe211df4c5fee392b48cdcc848bc609"
+        "size": 5372198,
+        "sha256": "5b0d7239bab7d67a49d3305095600e46c7fdb0857187906bc0093c5617590a60"
       },
       "pdf": {
         "path": "reports/pentaho-suite/sbom-pdia-11.0-11.0.0.1-259.pdf",
-        "size": 586221,
-        "sha256": "37f353c0be72b380cf603576476041241535121a8ef24aa508d008851d7c89f9"
+        "size": 568173,
+        "sha256": "d9305cac137b4053d9ca2606b7979f37122b6f43300d55f402e025d3a163a3da"
       }
     },
     {
       "project": "pdia",
       "version": "11.0.0.0",
       "build": "237",
-      "date": "2026-09-16",
-      "components": 2248,
+      "date": "2026-12-14",
+      "components": 2311,
       "zip": {
         "path": "reports/pentaho-suite/sbom-pdia-11.0-11.0.0.0-237.zip",
-        "size": 8171562,
-        "sha256": "fbb7f8e0dbfb28e5cd49300668f9ee0f0b503cb9267b060e66ea765aaf7a2864"
+        "size": 5400755,
+        "sha256": "d38540a55578de8d09fb652e4bdd1a02531ec8e3368eb2f449921f8f8bce19a1"
       },
       "pdf": {
         "path": "reports/pentaho-suite/sbom-pdia-11.0-11.0.0.0-237.pdf",
-        "size": 567092,
-        "sha256": "1c2003b0afd40f12e00bfa012f428773592e6ecf5192b6e8d9a723ca0fd54aff"
+        "size": 566166,
+        "sha256": "95e5d3c68b24a9d5edfc56dfa5a4ab8d69de1ac6b6e5f18c1168cbfa82259597"
       }
     },
     {
       "project": "pdia",
       "version": "10.2.0.11",
       "build": "461",
-      "date": "2026-11-20",
-      "components": 2027,
+      "date": "2026-12-14",
+      "components": 2034,
       "zip": {
         "path": "reports/pentaho-suite/sbom-pdia-10.2-10.2.0.11-461.zip",
-        "size": 4224991,
-        "sha256": "f4ddb1b542f8407657e62c665a395f02d4a2453103ad7fae0de6658c8f490722"
+        "size": 4273815,
+        "sha256": "b72fb9e28f23fb27dab658b485a894782824025e491053843e4d269e20ad21a9"
       },
       "pdf": {
         "path": "reports/pentaho-suite/sbom-pdia-10.2-10.2.0.11-461.pdf",
-        "size": 522584,
-        "sha256": "1bc0b749ce8ccd0f5015f6ffd99e140c1791020607166b1fa699f779b0aff42a"
+        "size": 528202,
+        "sha256": "8ea96e69e5bbeb050a0a8b1ce257741d695bbf1ff6749a94388c019d0cf8ac40"
       },
       "source": {
         "build_name": "pdia-10.2",
         "build_number": "10.2.0.11-461",
-        "run_url": "https://github.com/pentaho/pdia-security/actions/runs/44745049055",
-        "commit": "abf1743a068713780136dca77ee09e17d68a094d",
-        "sbom_sha256": "10b2aed29f5ac15e39b8047d178a87969ebe45988ba8019fc1b168322eaa763f"
+        "sbom_sha256": "e758318a1da5633e2b61e4e88bf04aa0f168c0fb022e82ad55fcc26ce3e4423b"
       }
     },
     {
       "project": "pdia",
       "version": "10.2.0.10",
       "build": "438",
-      "date": "2026-10-07",
-      "components": 2064,
+      "date": "2026-12-14",
+      "components": 2083,
       "zip": {
         "path": "reports/pentaho-suite/sbom-pdia-10.2-10.2.0.10-438.zip",
-        "size": 6076858,
-        "sha256": "889fbd4d5a0279d0be9a6b82db482ccd92164e2f8472d9398b2a678e371f772f"
+        "size": 4468670,
+        "sha256": "4b13160dd50200bcb11b64f616ed723357515e6b9d1d55e65fa2ac3575f7996f"
       },
       "pdf": {
         "path": "reports/pentaho-suite/sbom-pdia-10.2-10.2.0.10-438.pdf",
-        "size": 540618,
-        "sha256": "c77e79d10ab34a36c484116ab9f10a8c37376f8fd441419b48430c392de88439"
+        "size": 534373,
+        "sha256": "5c374621ba91e41adb3d84a5175bb402608d269e6dadaab13c8de1e08ec6f253"
       }
     },
     {
       "project": "pdia",
       "version": "10.2.0.9",
       "build": "418",
-      "date": "2026-08-26",
-      "components": 2068,
+      "date": "2026-12-14",
+      "components": 2085,
       "zip": {
         "path": "reports/pentaho-suite/sbom-pdia-10.2-10.2.0.9-418.zip",
-        "size": 7412064,
-        "sha256": "baa98e1a60238ded7207d6b71bb69b91c2aeb8e0292b6f5a0b03e28a176b6929"
+        "size": 4441103,
+        "sha256": "9d2a7a8e5df6fba5e2b9e46636b0aef2f410f3bc54b9e3c4e3bfd2e4efaab00b"
       },
       "pdf": {
         "path": "reports/pentaho-suite/sbom-pdia-10.2-10.2.0.9-418.pdf",
-        "size": 528272,
-        "sha256": "e3bcaed79009e0f2dff92cd326c2e515b055e606d476d06dd7abca956c5986e0"
+        "size": 533267,
+        "sha256": "f8ce7f760435de82d44be6d0f0ea2cdb4e9751017535f927243176664dd6dc2e"
       }
     },
     {
       "project": "pdia",
       "version": "10.2.0.8",
       "build": "403",
-      "date": "2026-08-26",
-      "components": 2077,
+      "date": "2026-12-11",
+      "components": 2094,
       "zip": {
         "path": "reports/pentaho-suite/sbom-pdia-10.2-10.2.0.8-403.zip",
-        "size": 7221829,
-        "sha256": "dacd4aaa323eb527218323522e2255dc647906f08d6bd25742cf09eb7062000f"
+        "size": 4447087,
+        "sha256": "cc0349df2812ef4c4fd3e7458b33725fbeab6df715f5bc451fe245ffe9a8a4ca"
       },
       "pdf": {
         "path": "reports/pentaho-suite/sbom-pdia-10.2-10.2.0.8-403.pdf",
-        "size": 523358,
-        "sha256": "3e7213eb5e65fe85eb422d90de8c4c96aebfd221e87f7abf7d6093ad31c07b43"
+        "size": 535160,
+        "sha256": "b285b35a66dcdeced16ebb70b1690ab6a39fa6afcf6d7f508d46221a627b0c76"
       }
     },
     {
       "project": "pdia-containers",
       "version": "11.0.0.4",
       "build": "338",
-      "date": "2026-11-20",
-      "components": 1306,
+      "date": "2026-12-15",
+      "components": 1319,
       "zip": {
         "path": "reports/pentaho-containers/sbom-pdia-containers-11.0-11.0.0.4-338.zip",
-        "size": 3649254,
-        "sha256": "828c8ddefd2e642486ef38cc04aff8e51abd6996c5375080294c8b4f41c77651"
+        "size": 3853070,
+        "sha256": "3d178f8dcda39ea1695b9b94a252ec77bce29336251d16752c3fee959b9c4894"
       },
       "pdf": {
         "path": "reports/pentaho-containers/sbom-pdia-containers-11.0-11.0.0.4-338.pdf",
-        "size": 519191,
-        "sha256": "6f8385b34ceccc2ac61f6b6a2a49428957334080a3e15336c7d072088282fc7d"
+        "size": 521565,
+        "sha256": "1e04fd48d07c75c26927a4248b55333f7148b34f3c28698c436d1d50ccee5d8a"
       },
       "source": {
         "build_name": "pdia-containers-11.0",
         "build_number": "11.0.0.4-338",
-        "run_url": "https://github.com/pentaho/pdia-security/actions/runs/44747497240",
-        "commit": "abf1743a068713780136dca77ee09e17d68a094d",
-        "sbom_sha256": "279313231b0c0e890991882b50dd2e5c4624f956d96bd271d6840f5c697e67ad"
+        "sbom_sha256": "076aaf60f2d9b5bd2966b6b6449d1fbb65da02da996020d71f868938884ee67e"
       }
     },
     {
       "project": "pdia-containers",
       "version": "11.0.0.3",
       "build": "312",
-      "date": "2026-10-09",
-      "components": 1364,
+      "date": "2026-12-15",
+      "components": 1366,
       "zip": {
         "path": "reports/pentaho-containers/sbom-pdia-containers-11.0-11.0.0.3-312.zip",
-        "size": 4775623,
-        "sha256": "f22cb9dca927e95e02f560c5bc2029bb61a467b0226839c0178bea0e48393498"
+        "size": 4398806,
+        "sha256": "3a849df5abf23d70e935c7b95ac4aa9d5d479dde0a9ae84603c903a9e3619141"
       },
       "pdf": {
         "path": "reports/pentaho-containers/sbom-pdia-containers-11.0-11.0.0.3-312.pdf",
-        "size": 582621,
-        "sha256": "ad547a0230e09507704ff79512303f42deee86165cda012d9f73933c7b605c76"
+        "size": 571784,
+        "sha256": "08143ab75b06df5b21432fc7e5c22ac18739627727f00e4e72af31c88aeff6e5"
       },
       "source": {
         "build_name": "pdia-containers-11.0",
         "build_number": "11.0.0.3-312",
-        "run_url": "https://github.com/pentaho/pdia-security/actions/runs/37964577148",
-        "commit": "c6ea7b8d558dde618abc322e51b2db68c7e001fd",
-        "sbom_sha256": "7520bf98aa3e6db3a926bf5520ce21f701b2ead57cbe137343b0f77aa829057b"
+        "sbom_sha256": "89abcd9e2c455904b8de089968aad5502f5d0406983f18ad1f513db73f4e884d"
       }
     },
     {
       "project": "pdia-containers",
       "version": "10.2.0.11",
       "build": "461",
-      "date": "2026-11-20",
-      "components": 2007,
+      "date": "2026-12-15",
+      "components": 2008,
       "zip": {
         "path": "reports/pentaho-containers/sbom-pdia-containers-10.2-10.2.0.11-461.zip",
-        "size": 5026226,
-        "sha256": "7abd4b9a6635b65ad792538dc09a5f1b6434a745d04d03cc563d745fee8530ca"
+        "size": 5061357,
+        "sha256": "91b3d7b6c355cb9df9396b692a829953f53d23677509fa9242babf733c5f402a"
       },
       "pdf": {
         "path": "reports/pentaho-containers/sbom-pdia-containers-10.2-10.2.0.11-461.pdf",
-        "size": 624113,
-        "sha256": "6b6c38eca2dc6da4674f211f2ae681f6775cf943375cf7074e568af381d6ec4f"
+        "size": 624273,
+        "sha256": "fb9dacc59b1b16ae9dee1c87ea22caebb164f003a263f7311dd0e77e90c34048"
       },
       "source": {
         "build_name": "pdia-containers-10.2",
         "build_number": "10.2.0.11-461",
-        "run_url": "https://github.com/pentaho/pdia-security/actions/runs/44748749632",
-        "commit": "a5f00df1aaaf6f095c24a86ec62382898eb11ab1",
-        "sbom_sha256": "2551d5ce1a4b6327146f3f9f94c47d2b3e70d1204a90c216bb885029bb3c4cfe"
+        "sbom_sha256": "47efa3ad1df1750755521134cf0546b10629d3c0d904aeef4c6b896fd0a1e97b"
       }
     },
     {
       "project": "pentaho-app-shell",
       "version": "0.1.16",
       "build": "e12fe18",
-      "date": "2026-11-20",
+      "date": "2026-12-14",
       "components": 188,
       "zip": {
         "path": "reports/app-shell/sbom-pentaho-app-shell-master-0.1.16.zip",
-        "size": 180771,
-        "sha256": "145e9e0b9f93a8273fc4c621de7c22d6d378ba3ddb82725824d2771ad1cdf0bf"
+        "size": 182066,
+        "sha256": "8578ba54aea2fa27bd390dcd32b048e82a747f0768ec726532e30d4940aca3f7"
       },
       "pdf": {
         "path": "reports/app-shell/sbom-pentaho-app-shell-master-0.1.16.pdf",
-        "size": 94734,
-        "sha256": "db3b0bbec6dafc9b3ef11f576f1c92b037871ed4247fba3640687ee010adf20d"
+        "size": 94147,
+        "sha256": "80a28fd6853868a849d1c1ae853101c12d4eeeddac8411ec6891168cad5931bb"
       },
       "source": {
         "build_name": "pentaho-app-shell-master",
         "build_number": "0.1.16",
-        "run_url": "https://github.com/pentaho/pdia-security/actions/runs/44756005782",
-        "commit": "a5f00df1aaaf6f095c24a86ec62382898eb11ab1",
-        "sbom_sha256": "f5a0d0807055280887af41bd9cab40f69f8806e7d86dbdbc163d43a88148bcae"
+        "sbom_sha256": "2e9280a162114435b6dea8a466a9d50a4f6fe4edc0e29b31ff3909fdb51245a1"
       }
     },
     {
       "project": "semantic-model-editor",
       "version": "1.0.2",
       "build": "1a8335f",
-      "date": "2026-11-20",
-      "components": 506,
+      "date": "2026-12-14",
+      "components": 519,
       "zip": {
         "path": "reports/semantic-model-editor/sbom-semantic-model-editor-main-1.0.2.zip",
-        "size": 1091552,
-        "sha256": "bbe3627d764b365b40c33448d4a98b26285f95c4bc688cfbc3ca853f514ae3f9"
+        "size": 1291350,
+        "sha256": "e631f2278a47fe19dd5bf8d4ba49a8162318acaf6b83d54d4156e7121600bb2b"
       },
       "pdf": {
         "path": "reports/semantic-model-editor/sbom-semantic-model-editor-main-1.0.2.pdf",
-        "size": 268208,
-        "sha256": "d64d15d3fac2052a41a83252373b8b99413213a4abad1d209bafa2d0c80de5d1"
+        "size": 269661,
+        "sha256": "d10c87d556965ad12e9a1c693ff659e1a77bd7ffd1a606849c71a4429011fce3"
       },
       "source": {
         "build_name": "semantic-model-editor-main",
         "build_number": "1.0.2",
-        "run_url": "https://github.com/pentaho/pdia-security/actions/runs/44755874273",
-        "commit": "a5f00df1aaaf6f095c24a86ec62382898eb11ab1",
-        "sbom_sha256": "b267eb8d77f5227afb273b0fb84a119a7ca08560ad880b92252b71880a609904"
+        "sbom_sha256": "afc1bc85bb42eaebe106bea7a2c6791b40c9f5538b4ba7da48dfddf13d0f918e"
       }
     }
   ]
