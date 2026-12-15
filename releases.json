@@ -108,8 +108,8 @@
       },
       "pdf": {
         "path": "reports/pentaho-suite/sbom-pdia-11.0-11.0.0.4-338.pdf",
-        "size": 603676,
-        "sha256": "5e096c0d8972fd2a2b69cce7f303afe03386b75be8915801a9e92b85c8287569"
+        "size": 605665,
+        "sha256": "8f16c451284efdb88065519232dbe802efd23fb93b1126e0e28a48af61b2fc39"
       },
       "source": {
         "build_name": "pdia-11.0",
@@ -337,8 +337,8 @@
       },
       "pdf": {
         "path": "reports/app-shell/sbom-pentaho-app-shell-master-0.1.16.pdf",
-        "size": 94147,
-        "sha256": "80a28fd6853868a849d1c1ae853101c12d4eeeddac8411ec6891168cad5931bb"
+        "size": 94807,
+        "sha256": "3202fb317dd21e7f2b432d8a8b92995ad46df8d4f3a2db0d6b3c4211e12b853d"
       },
       "source": {
         "build_name": "pentaho-app-shell-master",
@@ -359,8 +359,8 @@
       },
       "pdf": {
         "path": "reports/semantic-model-editor/sbom-semantic-model-editor-main-1.0.2.pdf",
-        "size": 269661,
-        "sha256": "d10c87d556965ad12e9a1c693ff659e1a77bd7ffd1a606849c71a4429011fce3"
+        "size": 270594,
+        "sha256": "fb44f9f7509ed2f0e8a6794a42ad31a6c02b187578e16f003740b4dd1b53763f"
       },
       "source": {
         "build_name": "semantic-model-editor-main",
