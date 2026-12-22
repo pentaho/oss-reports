@@ -247,6 +247,22 @@ class _Prepare(unittest.TestCase):
         return publish.prepare(gh, 42, root=self.root, **kw)
 
 
+class TestPrepareVariant(_Prepare):
+    build_name, build_number = "pdc-ga", "v11.0.2-abc1234-classic+0123456789ab"
+
+    def test_edition_is_saved_and_rendered(self):
+        for edition in ("classic", "full"):
+            with self.subTest(edition):
+                self.build_number = f"v11.0.2-abc1234-{edition}+0123456789ab"
+                self.setUp()
+                rel = self.prepare(self.fake())["release"]
+                label = edition.title()
+                self.assertEqual(rel["variant"], label)
+                self.assertIn(rel, site_render.load_releases(self.root / "releases.json"))
+                self.assertIn(f"Download PDF report for 11.0.2.0 build abc1234 {label}",
+                              (self.root / "index.html").read_text())
+
+
 class TestPrepareWithManifest(_Prepare):
     def test_build_artifact_nodes_are_not_components(self):
         """pdia-security's graph layer (pdia:role=artifact) is not counted."""
@@ -270,6 +286,7 @@ class TestPrepareWithManifest(_Prepare):
         self.assertEqual(pdf_path.read_bytes(), _PDF)
 
         rel = result["release"]
+        self.assertNotIn("variant", rel)
         self.assertEqual((rel["project"], rel["version"], rel["build"], rel["date"],
                           rel["components"]),
                          ("pdia", "11.0.0.4", "330", "2026-10-20", 3))
