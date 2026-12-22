@@ -1,21 +1,79 @@
 {
   "releases": [
     {
-      "project": "pdc-docker-deployment",
-      "version": "11.0.0.0",
-      "build": "c99927d",
-      "date": "2026-05-28",
-      "components": 8850,
+      "project": "pdc-ga",
+      "version": "11.0.1.0",
+      "build": "3572253",
+      "date": "2026-12-16",
+      "components": 7233,
       "zip": {
-        "path": "reports/pentaho-catalog/sbom-pdc-docker-deployment-release-release-v11.0.0-c99927d.zip",
-        "size": 20403088,
-        "sha256": "61e9c552ee492af2fe02093fa09c940d44f35fc97e8e7e0f222c626f81a4c0b6"
+        "path": "reports/pentaho-catalog/sbom-pdc-ga-v11.0.1-3572253-classic+d9175507b5ef.zip",
+        "size": 9501199,
+        "sha256": "f106dcd7e1484953830aacc28a4801021e9255365162907e7be2208437b78496"
       },
       "pdf": {
-        "path": "reports/pentaho-catalog/sbom-pdc-docker-deployment-release-release-v11.0.0-c99927d.pdf",
-        "size": 1759138,
-        "sha256": "7b4773cfd0d1ffb1c3f0c2f4c8cdbe04f7a4cf18db7777e6acc2d07f6efc521d"
-      }
+        "path": "reports/pentaho-catalog/sbom-pdc-ga-v11.0.1-3572253-classic+d9175507b5ef.pdf",
+        "size": 1438674,
+        "sha256": "7ef830f90c21d6248e804332c56e15a24c41d5940e54ec7feec2567adde9b691"
+      },
+      "source": {
+        "build_name": "pdc-ga",
+        "build_number": "v11.0.1-3572253-classic+d9175507b5ef",
+        "run_url": "https://github.com/pentaho/pdia-security/actions/runs/49811473656",
+        "commit": "ec4aa4cccc35cf497d3a0f7af721c1773a75d065",
+        "sbom_sha256": "657c58da8048e8bf1a21575b429426282312572aa8036a00907c06c2f40c65ba"
+      },
+      "variant": "Classic"
+    },
+    {
+      "project": "pdc-ga",
+      "version": "11.0.0.0",
+      "build": "aeb3401",
+      "date": "2026-12-15",
+      "components": 7487,
+      "zip": {
+        "path": "reports/pentaho-catalog/sbom-pdc-ga-v11.0.0-aeb3401-classic+54dabe48ff37.zip",
+        "size": 10931779,
+        "sha256": "13f53fc2a71a3f5897a6e4ee3e07f93ba17fc2ee354cd6281523822f1b663a48"
+      },
+      "pdf": {
+        "path": "reports/pentaho-catalog/sbom-pdc-ga-v11.0.0-aeb3401-classic+54dabe48ff37.pdf",
+        "size": 1479722,
+        "sha256": "7498eeffe359889fbc672e08e7ed13a8c2a95b2c4378060d13d33778da34b5dc"
+      },
+      "source": {
+        "build_name": "pdc-ga",
+        "build_number": "v11.0.0-aeb3401-classic+54dabe48ff37",
+        "run_url": "https://github.com/pentaho/pdia-security/actions/runs/49615265374",
+        "commit": "ec4aa4cccc35cf497d3a0f7af721c1773a75d065",
+        "sbom_sha256": "44d0dfb28dde2f776130acd6e5242b69613c7b8d50cdb7daf132674fb9320085"
+      },
+      "variant": "Classic"
+    },
+    {
+      "project": "pdc-ga",
+      "version": "11.0.0.0",
+      "build": "aeb3401",
+      "date": "2026-12-15",
+      "components": 8968,
+      "zip": {
+        "path": "reports/pentaho-catalog/sbom-pdc-ga-v11.0.0-aeb3401-full+2546af25650b.zip",
+        "size": 18721913,
+        "sha256": "044dffb3c9b7ec39b8504c0ec982b0ec171e103bc93e4e008a48508b579a6691"
+      },
+      "pdf": {
+        "path": "reports/pentaho-catalog/sbom-pdc-ga-v11.0.0-aeb3401-full+2546af25650b.pdf",
+        "size": 1826298,
+        "sha256": "2116689509a57510e388c5ac6eb3e8a900ce44715470824ce8e9f45beb66c064"
+      },
+      "source": {
+        "build_name": "pdc-ga",
+        "build_number": "v11.0.0-aeb3401-full+2546af25650b",
+        "run_url": "https://github.com/pentaho/pdia-security/actions/runs/49589344204",
+        "commit": "ec4aa4cccc35cf497d3a0f7af721c1773a75d065",
+        "sbom_sha256": "d2dcf4403fe4011ca85cd7ab8de4408e023fb8e04d4f4db51f36c52444ed649a"
+      },
+      "variant": "Full"
     },
     {
       "project": "pdi-openlineage-plugin-ee",
@@ -256,6 +314,78 @@
         "path": "reports/pentaho-suite/sbom-pdia-10.2-10.2.0.8-403.pdf",
         "size": 535160,
         "sha256": "b285b35a66dcdeced16ebb70b1690ab6a39fa6afcf6d7f508d46221a627b0c76"
+      }
+    },
+    {
+      "project": "pdia",
+      "version": "10.2.0.7",
+      "build": "399",
+      "date": "2026-12-22",
+      "components": 2094,
+      "zip": {
+        "path": "reports/pentaho-suite/sbom-pdia-10.2-10.2.0.7-399.zip",
+        "size": 4466499,
+        "sha256": "7373212f9b38db6d2c7b579ddd2d308fbc4bff3f35ebc34177de3575de437c71"
+      },
+      "pdf": {
+        "path": "reports/pentaho-suite/sbom-pdia-10.2-10.2.0.7-399.pdf",
+        "size": 534789,
+        "sha256": "1789c444970423f2f1510943ac7bf9e60268587e1d02872cb32752538895beee"
+      },
+      "source": {
+        "build_name": "pdia-10.2",
+        "build_number": "10.2.0.7-399",
+        "run_url": "https://github.com/pentaho/pdia-security/actions/runs/51085339625",
+        "commit": "7b358bf7093aeb1ca2cfcd7f37830af46a524e1a",
+        "sbom_sha256": "5a6b1469d3d4883d27501170d60e4f38a8ada84964b6f7359b86f8896c597ce6"
+      }
+    },
+    {
+      "project": "pdia",
+      "version": "10.2.0.6",
+      "build": "378",
+      "date": "2026-12-22",
+      "components": 2057,
+      "zip": {
+        "path": "reports/pentaho-suite/sbom-pdia-10.2-10.2.0.6-378.zip",
+        "size": 4474831,
+        "sha256": "74605e7cf7d6afea24aadd312aa713289c9222b2a92d81432e337f7d52de0310"
+      },
+      "pdf": {
+        "path": "reports/pentaho-suite/sbom-pdia-10.2-10.2.0.6-378.pdf",
+        "size": 541637,
+        "sha256": "b6ab87df2c63987e52e24af83bcf21fc77f89f16ad8f9f8ba5f1b9a58ef73dd9"
+      },
+      "source": {
+        "build_name": "pdia-10.2",
+        "build_number": "10.2.0.6-378",
+        "run_url": "https://github.com/pentaho/pdia-security/actions/runs/51071993776",
+        "commit": "7b358bf7093aeb1ca2cfcd7f37830af46a524e1a",
+        "sbom_sha256": "54ecb307f9721d76569dd1af85aa2832014ce1e6a70aec2278377480aa9136c3"
+      }
+    },
+    {
+      "project": "pdia",
+      "version": "10.2.0.5",
+      "build": "358",
+      "date": "2026-12-21",
+      "components": 2061,
+      "zip": {
+        "path": "reports/pentaho-suite/sbom-pdia-10.2-10.2.0.5-358.zip",
+        "size": 4407367,
+        "sha256": "dd5c49bdf2b8ab7d73324aa184e9cc1fafd1540a76d29c47bb0d1b0570d95fbc"
+      },
+      "pdf": {
+        "path": "reports/pentaho-suite/sbom-pdia-10.2-10.2.0.5-358.pdf",
+        "size": 542630,
+        "sha256": "e4a7038b3ed91aa80a22e681014212c3d9b1c40f7255a7a4c01c80922eda66eb"
+      },
+      "source": {
+        "build_name": "pdia-10.2",
+        "build_number": "10.2.0.5-358",
+        "run_url": "https://github.com/pentaho/pdia-security/actions/runs/50858744194",
+        "commit": "7b358bf7093aeb1ca2cfcd7f37830af46a524e1a",
+        "sbom_sha256": "91d04dcf3562341419bdb4e45b2c48f8395cf0a7d76e6829f78e99147935dd90"
       }
     },
     {

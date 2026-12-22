@@ -50,8 +50,7 @@ class TestRouteProject(unittest.TestCase):
             "pdia-containers-10.2": "pdia-containers",
             "pdi-openlineage-plugin-ee-release-0.7": "pdi-openlineage-plugin-ee",
             "pdi-openlineage-plugin-ee-main": "pdi-openlineage-plugin-ee",
-            "pdc-docker-deployment-release": "pdc-docker-deployment",
-            "pdc-docker-deployment": "pdc-docker-deployment",
+            "pdc-ga": "pdc-ga",
             "pdi-plugin-salesforce-ee-main": "pdi-plugin-salesforce-ee",
             "pentaho-app-shell-master": "pentaho-app-shell",
             "semantic-model-editor-main": "semantic-model-editor",
@@ -83,9 +82,9 @@ class TestDeriveRelease(unittest.TestCase):
                          ("0.7.1", "353"))
 
     def test_pdc_pattern_and_padding(self):
-        self.assertEqual(publish.derive_release("release-v11.0.0-c99927d",
-                                                PROJECTS["pdc-docker-deployment"]),
-                         ("11.0.0.0", "c99927d"))
+        self.assertEqual(publish.derive_release("v11.0.0-aeb3401-full+2546af25650b",
+                                                PROJECTS["pdc-ga"]),
+                         ("11.0.0.0", "aeb3401"))
 
     def test_no_match_fails_with_hint(self):
         with self.assertRaisesRegex(ValueError, "--version"):

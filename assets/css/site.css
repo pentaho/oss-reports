@@ -71,9 +71,11 @@ code { font-family: var(--mono); font-size: 0.88em; background: #eef0f3; padding
 .stat span { font-size: 13px; color: rgba(255, 255, 255, 0.7); }
 
 /* --- Product navigation -------------------------------------------------- */
-.product-nav { margin-top: -28px; }
-.product-nav ul { list-style: none; margin: 0; padding: 8px; display: flex; flex-wrap: wrap; gap: 8px; background: var(--surface); border-radius: 999px; box-shadow: var(--shadow); width: fit-content; max-width: 100%; }
-.product-nav a { display: block; padding: 10px 18px; border-radius: 999px; color: var(--text); font-size: 14px; font-weight: 500; }
+.product-nav { margin-top: -44px; }
+.directory { display: grid; grid-template-columns: max-content 1fr; align-items: center; column-gap: 24px; row-gap: 4px; padding: 14px 24px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+.directory-label { font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.directory ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px; }
+.product-nav a { display: block; padding: 7px 12px; border-radius: 6px; color: var(--text); font-size: 14px; font-weight: 500; }
 .product-nav a:hover { background: var(--red-tint); color: var(--red-dark); text-decoration: none; }
 
 /* --- Sections ------------------------------------------------------------ */
@@ -100,6 +102,7 @@ table.reports th.num { text-align: right; }
 table.reports .center, table.reports th.center { text-align: center; }
 table.reports td:first-child { white-space: nowrap; }
 .version { font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.variant { margin-left: 8px; font-size: 13px; color: var(--muted); }
 .build { color: var(--muted); font-family: var(--mono); font-size: 13px; }
 .date { white-space: nowrap; color: var(--muted); font-variant-numeric: tabular-nums; }
 .latest { display: inline-block; margin-left: 8px; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--red-dark); background: var(--red-tint); padding: 2px 8px; border-radius: 999px; vertical-align: 2px; }
@@ -173,8 +176,12 @@ details.archive[open] summary { border-bottom: 1px solid var(--line); }
 .footer a:hover { color: #fff; }
 
 @media (max-width: 760px) {
-  .topnav { display: none; }
   .brand-sub, .brand-divider { display: none; }
+  .topnav { gap: 16px; white-space: nowrap; }
+  .topnav a:last-child { display: none; }
+  .directory { grid-template-columns: 1fr; padding: 14px 12px; }
+  .directory-label { padding: 6px 12px 0; }
+  .variant { display: block; margin: 0; }
   .hero { padding: 48px 0 72px; }
   .grid-2 { grid-template-columns: 1fr; }
   .card-head { flex-direction: column; padding: 20px; }
@@ -189,5 +196,4 @@ details.archive[open] summary { border-bottom: 1px solid var(--line); }
   .btn { min-width: 0; }
   .btn small { display: none; }
   table.reports td.verify { padding-right: 10px; }
-  .product-nav ul { border-radius: var(--radius); }
 }

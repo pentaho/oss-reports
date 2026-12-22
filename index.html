@@ -18,9 +18,10 @@
         <span class="brand-divider" aria-hidden="true"></span>
         <span class="brand-sub">Open Source Reports</span>
       </a>
-      <nav class="topnav" aria-label="External">
+      <nav class="topnav" aria-label="Site">
+        <a href="#formats">Report formats</a>
+        <a href="#archive">Archive</a>
         <a href="https://pentaho.com/">pentaho.com</a>
-        <a href="https://github.com/pentaho/oss-reports">GitHub</a>
       </nav>
     </div>
   </header>
@@ -32,7 +33,7 @@
       <p>Software Bills of Materials listing every open source component shipped with Pentaho, its version, its license and its copyright. Each release is published as a machine-readable CycloneDX JSON file and a human-readable PDF report.</p>
       <div class="stats">
         <div class="stat"><strong>7</strong><span>Products</span></div>
-        <div class="stat"><strong>19</strong><span>Current releases</span></div>
+        <div class="stat"><strong>24</strong><span>Current releases</span></div>
         <div class="stat"><strong>CycloneDX 1.6</strong><span>JSON + PDF formats</span></div>
       </div>
     </div>
@@ -40,17 +41,21 @@
 
   <nav class="product-nav" aria-label="Products">
     <div class="container">
-      <ul>
-        <li><a href="#pdia">Data Integration &amp; Analytics</a></li>
-        <li><a href="#containers">Container Images</a></li>
-        <li><a href="#data-lineage">Data Lineage Plugin</a></li>
-        <li><a href="#salesforce">Salesforce Plugin</a></li>
-        <li><a href="#app-shell">App Shell</a></li>
-        <li><a href="#semantic-model-editor">Semantic Model Editor</a></li>
-        <li><a href="#data-catalog">Data Catalog</a></li>
-        <li><a href="#formats">Formats</a></li>
-        <li><a href="#archive">Archive</a></li>
-      </ul>
+      <div class="directory">
+        <span class="directory-label" id="nav-platform">Platform</span>
+        <ul aria-labelledby="nav-platform">
+          <li><a href="#pdia">Data Integration &amp; Analytics</a></li>
+          <li><a href="#containers">Container Images</a></li>
+          <li><a href="#data-catalog">Data Catalog</a></li>
+        </ul>
+        <span class="directory-label" id="nav-plugins">Plugins &amp; tools</span>
+        <ul aria-labelledby="nav-plugins">
+          <li><a href="#data-lineage">Data Lineage Plugin</a></li>
+          <li><a href="#salesforce">Salesforce Plugin</a></li>
+          <li><a href="#app-shell">App Shell</a></li>
+          <li><a href="#semantic-model-editor">Semantic Model Editor</a></li>
+        </ul>
+      </div>
     </div>
   </nav>
 
@@ -155,6 +160,33 @@
               <td class="center"><a class="btn btn-pdf" href="https://raw.githubusercontent.com/pentaho/oss-reports/main/reports/pentaho-suite/sbom-pdia-10.2-10.2.0.8-403.pdf" aria-label="Download PDF report for 10.2.0.8 build 403"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13h6M9 17h6"/></svg>PDF <small>523 KB</small></a></td>
               <td class="verify"><button type="button" class="sha-btn" popovertarget="sha-98282cc6a237" style="anchor-name: --sha-98282cc6a237" title="SHA-256 checksums" aria-label="SHA-256 checksums for 10.2.0.8 build 403"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></button><div class="sha-pop" id="sha-98282cc6a237" popover style="position-anchor: --sha-98282cc6a237"><p class="sha-title">SHA-256 &middot; 10.2.0.8 build 403</p><dl><dt>CycloneDX ZIP</dt><dd><code>cc0349df2812ef4c4fd3e7458b33725fbeab6df715f5bc451fe245ffe9a8a4ca</code><button type="button" class="copy" data-copy="cc0349df2812ef4c4fd3e7458b33725fbeab6df715f5bc451fe245ffe9a8a4ca" aria-label="Copy CycloneDX ZIP SHA-256">Copy</button></dd><dt>PDF report</dt><dd><code>b285b35a66dcdeced16ebb70b1690ab6a39fa6afcf6d7f508d46221a627b0c76</code><button type="button" class="copy" data-copy="b285b35a66dcdeced16ebb70b1690ab6a39fa6afcf6d7f508d46221a627b0c76" aria-label="Copy PDF report SHA-256">Copy</button></dd></dl><p class="sha-hint">Verify a download with <code>shasum -a 256 &lt;file&gt;</code></p></div></td>
             </tr>
+            <tr>
+              <td><span class="version">10.2.0.7</span></td>
+              <td class="build">399</td>
+              <td class="date">2026-12-22</td>
+              <td class="num">2,094</td>
+              <td class="center"><a class="btn btn-json" href="https://raw.githubusercontent.com/pentaho/oss-reports/main/reports/pentaho-suite/sbom-pdia-10.2-10.2.0.7-399.zip" aria-label="Download CycloneDX JSON for 10.2.0.7 build 399"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v3h16v-3"/></svg>ZIP <small>4.3 MB</small></a></td>
+              <td class="center"><a class="btn btn-pdf" href="https://raw.githubusercontent.com/pentaho/oss-reports/main/reports/pentaho-suite/sbom-pdia-10.2-10.2.0.7-399.pdf" aria-label="Download PDF report for 10.2.0.7 build 399"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13h6M9 17h6"/></svg>PDF <small>522 KB</small></a></td>
+              <td class="verify"><button type="button" class="sha-btn" popovertarget="sha-34e5dd481f34" style="anchor-name: --sha-34e5dd481f34" title="SHA-256 checksums" aria-label="SHA-256 checksums for 10.2.0.7 build 399"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></button><div class="sha-pop" id="sha-34e5dd481f34" popover style="position-anchor: --sha-34e5dd481f34"><p class="sha-title">SHA-256 &middot; 10.2.0.7 build 399</p><dl><dt>CycloneDX ZIP</dt><dd><code>7373212f9b38db6d2c7b579ddd2d308fbc4bff3f35ebc34177de3575de437c71</code><button type="button" class="copy" data-copy="7373212f9b38db6d2c7b579ddd2d308fbc4bff3f35ebc34177de3575de437c71" aria-label="Copy CycloneDX ZIP SHA-256">Copy</button></dd><dt>PDF report</dt><dd><code>1789c444970423f2f1510943ac7bf9e60268587e1d02872cb32752538895beee</code><button type="button" class="copy" data-copy="1789c444970423f2f1510943ac7bf9e60268587e1d02872cb32752538895beee" aria-label="Copy PDF report SHA-256">Copy</button></dd></dl><p class="sha-hint">Verify a download with <code>shasum -a 256 &lt;file&gt;</code></p></div></td>
+            </tr>
+            <tr>
+              <td><span class="version">10.2.0.6</span></td>
+              <td class="build">378</td>
+              <td class="date">2026-12-22</td>
+              <td class="num">2,057</td>
+              <td class="center"><a class="btn btn-json" href="https://raw.githubusercontent.com/pentaho/oss-reports/main/reports/pentaho-suite/sbom-pdia-10.2-10.2.0.6-378.zip" aria-label="Download CycloneDX JSON for 10.2.0.6 build 378"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v3h16v-3"/></svg>ZIP <small>4.3 MB</small></a></td>
+              <td class="center"><a class="btn btn-pdf" href="https://raw.githubusercontent.com/pentaho/oss-reports/main/reports/pentaho-suite/sbom-pdia-10.2-10.2.0.6-378.pdf" aria-label="Download PDF report for 10.2.0.6 build 378"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13h6M9 17h6"/></svg>PDF <small>529 KB</small></a></td>
+              <td class="verify"><button type="button" class="sha-btn" popovertarget="sha-1c9bb8481a56" style="anchor-name: --sha-1c9bb8481a56" title="SHA-256 checksums" aria-label="SHA-256 checksums for 10.2.0.6 build 378"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></button><div class="sha-pop" id="sha-1c9bb8481a56" popover style="position-anchor: --sha-1c9bb8481a56"><p class="sha-title">SHA-256 &middot; 10.2.0.6 build 378</p><dl><dt>CycloneDX ZIP</dt><dd><code>74605e7cf7d6afea24aadd312aa713289c9222b2a92d81432e337f7d52de0310</code><button type="button" class="copy" data-copy="74605e7cf7d6afea24aadd312aa713289c9222b2a92d81432e337f7d52de0310" aria-label="Copy CycloneDX ZIP SHA-256">Copy</button></dd><dt>PDF report</dt><dd><code>b6ab87df2c63987e52e24af83bcf21fc77f89f16ad8f9f8ba5f1b9a58ef73dd9</code><button type="button" class="copy" data-copy="b6ab87df2c63987e52e24af83bcf21fc77f89f16ad8f9f8ba5f1b9a58ef73dd9" aria-label="Copy PDF report SHA-256">Copy</button></dd></dl><p class="sha-hint">Verify a download with <code>shasum -a 256 &lt;file&gt;</code></p></div></td>
+            </tr>
+            <tr>
+              <td><span class="version">10.2.0.5</span></td>
+              <td class="build">358</td>
+              <td class="date">2026-12-21</td>
+              <td class="num">2,061</td>
+              <td class="center"><a class="btn btn-json" href="https://raw.githubusercontent.com/pentaho/oss-reports/main/reports/pentaho-suite/sbom-pdia-10.2-10.2.0.5-358.zip" aria-label="Download CycloneDX JSON for 10.2.0.5 build 358"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v3h16v-3"/></svg>ZIP <small>4.2 MB</small></a></td>
+              <td class="center"><a class="btn btn-pdf" href="https://raw.githubusercontent.com/pentaho/oss-reports/main/reports/pentaho-suite/sbom-pdia-10.2-10.2.0.5-358.pdf" aria-label="Download PDF report for 10.2.0.5 build 358"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13h6M9 17h6"/></svg>PDF <small>530 KB</small></a></td>
+              <td class="verify"><button type="button" class="sha-btn" popovertarget="sha-13e6bbe07dd6" style="anchor-name: --sha-13e6bbe07dd6" title="SHA-256 checksums" aria-label="SHA-256 checksums for 10.2.0.5 build 358"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></button><div class="sha-pop" id="sha-13e6bbe07dd6" popover style="position-anchor: --sha-13e6bbe07dd6"><p class="sha-title">SHA-256 &middot; 10.2.0.5 build 358</p><dl><dt>CycloneDX ZIP</dt><dd><code>dd5c49bdf2b8ab7d73324aa184e9cc1fafd1540a76d29c47bb0d1b0570d95fbc</code><button type="button" class="copy" data-copy="dd5c49bdf2b8ab7d73324aa184e9cc1fafd1540a76d29c47bb0d1b0570d95fbc" aria-label="Copy CycloneDX ZIP SHA-256">Copy</button></dd><dt>PDF report</dt><dd><code>e4a7038b3ed91aa80a22e681014212c3d9b1c40f7255a7a4c01c80922eda66eb</code><button type="button" class="copy" data-copy="e4a7038b3ed91aa80a22e681014212c3d9b1c40f7255a7a4c01c80922eda66eb" aria-label="Copy PDF report SHA-256">Copy</button></dd></dl><p class="sha-hint">Verify a download with <code>shasum -a 256 &lt;file&gt;</code></p></div></td>
+            </tr>
 <!-- /project:pdia -->
             </tbody>
           </table>
@@ -209,6 +241,54 @@
         </div>
       </section>
 
+      <section class="card" id="data-catalog" aria-labelledby="pdc-title">
+        <div class="card-head">
+          <div>
+            <h3 id="pdc-title">Pentaho Data Catalog</h3>
+            <p>Data discovery, governance and cataloging platform, in its Classic and Full editions.</p>
+          </div>
+          <span class="tag">CycloneDX 1.6</span>
+        </div>
+        <div class="table-wrap">
+          <table class="reports">
+            <thead>
+              <tr><th scope="col">Version</th><th scope="col">Build</th><th scope="col">Generated</th><th scope="col" class="num">Components</th><th scope="col" class="center">CycloneDX JSON</th><th scope="col" class="center">PDF report</th><th scope="col" class="verify"><span class="sr-only">SHA-256 checksums</span></th></tr>
+            </thead>
+            <tbody>
+<!-- project:pdc-ga -->
+            <tr>
+              <td><span class="version">11.0.1.0</span><span class="variant">Classic</span><span class="latest">Latest</span></td>
+              <td class="build">3572253</td>
+              <td class="date">2026-12-16</td>
+              <td class="num">7,233</td>
+              <td class="center"><a class="btn btn-json" href="https://raw.githubusercontent.com/pentaho/oss-reports/main/reports/pentaho-catalog/sbom-pdc-ga-v11.0.1-3572253-classic+d9175507b5ef.zip" aria-label="Download CycloneDX JSON for 11.0.1.0 build 3572253 Classic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v3h16v-3"/></svg>ZIP <small>9.1 MB</small></a></td>
+              <td class="center"><a class="btn btn-pdf" href="https://raw.githubusercontent.com/pentaho/oss-reports/main/reports/pentaho-catalog/sbom-pdc-ga-v11.0.1-3572253-classic+d9175507b5ef.pdf" aria-label="Download PDF report for 11.0.1.0 build 3572253 Classic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13h6M9 17h6"/></svg>PDF <small>1.4 MB</small></a></td>
+              <td class="verify"><button type="button" class="sha-btn" popovertarget="sha-ad29f75777bb" style="anchor-name: --sha-ad29f75777bb" title="SHA-256 checksums" aria-label="SHA-256 checksums for 11.0.1.0 build 3572253 Classic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></button><div class="sha-pop" id="sha-ad29f75777bb" popover style="position-anchor: --sha-ad29f75777bb"><p class="sha-title">SHA-256 &middot; 11.0.1.0 build 3572253 Classic</p><dl><dt>CycloneDX ZIP</dt><dd><code>f106dcd7e1484953830aacc28a4801021e9255365162907e7be2208437b78496</code><button type="button" class="copy" data-copy="f106dcd7e1484953830aacc28a4801021e9255365162907e7be2208437b78496" aria-label="Copy CycloneDX ZIP SHA-256">Copy</button></dd><dt>PDF report</dt><dd><code>7ef830f90c21d6248e804332c56e15a24c41d5940e54ec7feec2567adde9b691</code><button type="button" class="copy" data-copy="7ef830f90c21d6248e804332c56e15a24c41d5940e54ec7feec2567adde9b691" aria-label="Copy PDF report SHA-256">Copy</button></dd></dl><p class="sha-hint">Verify a download with <code>shasum -a 256 &lt;file&gt;</code></p></div></td>
+            </tr>
+            <tr>
+              <td><span class="version">11.0.0.0</span><span class="variant">Classic</span></td>
+              <td class="build">aeb3401</td>
+              <td class="date">2026-12-15</td>
+              <td class="num">7,487</td>
+              <td class="center"><a class="btn btn-json" href="https://raw.githubusercontent.com/pentaho/oss-reports/main/reports/pentaho-catalog/sbom-pdc-ga-v11.0.0-aeb3401-classic+54dabe48ff37.zip" aria-label="Download CycloneDX JSON for 11.0.0.0 build aeb3401 Classic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v3h16v-3"/></svg>ZIP <small>10.4 MB</small></a></td>
+              <td class="center"><a class="btn btn-pdf" href="https://raw.githubusercontent.com/pentaho/oss-reports/main/reports/pentaho-catalog/sbom-pdc-ga-v11.0.0-aeb3401-classic+54dabe48ff37.pdf" aria-label="Download PDF report for 11.0.0.0 build aeb3401 Classic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13h6M9 17h6"/></svg>PDF <small>1.4 MB</small></a></td>
+              <td class="verify"><button type="button" class="sha-btn" popovertarget="sha-16c30a91a18c" style="anchor-name: --sha-16c30a91a18c" title="SHA-256 checksums" aria-label="SHA-256 checksums for 11.0.0.0 build aeb3401 Classic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></button><div class="sha-pop" id="sha-16c30a91a18c" popover style="position-anchor: --sha-16c30a91a18c"><p class="sha-title">SHA-256 &middot; 11.0.0.0 build aeb3401 Classic</p><dl><dt>CycloneDX ZIP</dt><dd><code>13f53fc2a71a3f5897a6e4ee3e07f93ba17fc2ee354cd6281523822f1b663a48</code><button type="button" class="copy" data-copy="13f53fc2a71a3f5897a6e4ee3e07f93ba17fc2ee354cd6281523822f1b663a48" aria-label="Copy CycloneDX ZIP SHA-256">Copy</button></dd><dt>PDF report</dt><dd><code>7498eeffe359889fbc672e08e7ed13a8c2a95b2c4378060d13d33778da34b5dc</code><button type="button" class="copy" data-copy="7498eeffe359889fbc672e08e7ed13a8c2a95b2c4378060d13d33778da34b5dc" aria-label="Copy PDF report SHA-256">Copy</button></dd></dl><p class="sha-hint">Verify a download with <code>shasum -a 256 &lt;file&gt;</code></p></div></td>
+            </tr>
+            <tr>
+              <td><span class="version">11.0.0.0</span><span class="variant">Full</span></td>
+              <td class="build">aeb3401</td>
+              <td class="date">2026-12-15</td>
+              <td class="num">8,968</td>
+              <td class="center"><a class="btn btn-json" href="https://raw.githubusercontent.com/pentaho/oss-reports/main/reports/pentaho-catalog/sbom-pdc-ga-v11.0.0-aeb3401-full+2546af25650b.zip" aria-label="Download CycloneDX JSON for 11.0.0.0 build aeb3401 Full"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v3h16v-3"/></svg>ZIP <small>17.9 MB</small></a></td>
+              <td class="center"><a class="btn btn-pdf" href="https://raw.githubusercontent.com/pentaho/oss-reports/main/reports/pentaho-catalog/sbom-pdc-ga-v11.0.0-aeb3401-full+2546af25650b.pdf" aria-label="Download PDF report for 11.0.0.0 build aeb3401 Full"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13h6M9 17h6"/></svg>PDF <small>1.7 MB</small></a></td>
+              <td class="verify"><button type="button" class="sha-btn" popovertarget="sha-c6d9baece66f" style="anchor-name: --sha-c6d9baece66f" title="SHA-256 checksums" aria-label="SHA-256 checksums for 11.0.0.0 build aeb3401 Full"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></button><div class="sha-pop" id="sha-c6d9baece66f" popover style="position-anchor: --sha-c6d9baece66f"><p class="sha-title">SHA-256 &middot; 11.0.0.0 build aeb3401 Full</p><dl><dt>CycloneDX ZIP</dt><dd><code>044dffb3c9b7ec39b8504c0ec982b0ec171e103bc93e4e008a48508b579a6691</code><button type="button" class="copy" data-copy="044dffb3c9b7ec39b8504c0ec982b0ec171e103bc93e4e008a48508b579a6691" aria-label="Copy CycloneDX ZIP SHA-256">Copy</button></dd><dt>PDF report</dt><dd><code>2116689509a57510e388c5ac6eb3e8a900ce44715470824ce8e9f45beb66c064</code><button type="button" class="copy" data-copy="2116689509a57510e388c5ac6eb3e8a900ce44715470824ce8e9f45beb66c064" aria-label="Copy PDF report SHA-256">Copy</button></dd></dl><p class="sha-hint">Verify a download with <code>shasum -a 256 &lt;file&gt;</code></p></div></td>
+            </tr>
+<!-- /project:pdc-ga -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+
       <section class="card" id="data-lineage" aria-labelledby="ol-title">
         <div class="card-head">
           <div>
@@ -234,7 +314,7 @@
               <td class="verify"><button type="button" class="sha-btn" popovertarget="sha-566e8d9d6f34" style="anchor-name: --sha-566e8d9d6f34" title="SHA-256 checksums" aria-label="SHA-256 checksums for 0.8.0 build 377"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></button><div class="sha-pop" id="sha-566e8d9d6f34" popover style="position-anchor: --sha-566e8d9d6f34"><p class="sha-title">SHA-256 &middot; 0.8.0 build 377</p><dl><dt>CycloneDX ZIP</dt><dd><code>00cfb56fbce842c9972d17a7e64e935d82f521c5b308c041d018af644444fda2</code><button type="button" class="copy" data-copy="00cfb56fbce842c9972d17a7e64e935d82f521c5b308c041d018af644444fda2" aria-label="Copy CycloneDX ZIP SHA-256">Copy</button></dd><dt>PDF report</dt><dd><code>f0b2b421fa61d3f60cd35eef47bae43b0c8d36a573ce2e45d1c884912f2cca3f</code><button type="button" class="copy" data-copy="f0b2b421fa61d3f60cd35eef47bae43b0c8d36a573ce2e45d1c884912f2cca3f" aria-label="Copy PDF report SHA-256">Copy</button></dd></dl><p class="sha-hint">Verify a download with <code>shasum -a 256 &lt;file&gt;</code></p></div></td>
             </tr>
             <tr>
-              <td><span class="version">0.7.1</span><span class="latest">Latest</span></td>
+              <td><span class="version">0.7.1</span></td>
               <td class="build">353</td>
               <td class="date">2026-12-14</td>
               <td class="num">318</td>
@@ -347,36 +427,6 @@
         </div>
       </section>
 
-      <section class="card" id="data-catalog" aria-labelledby="pdc-title">
-        <div class="card-head">
-          <div>
-            <h3 id="pdc-title">Pentaho Data Catalog</h3>
-            <p>Data discovery, governance and cataloging platform.</p>
-          </div>
-          <span class="tag">CycloneDX 1.6</span>
-        </div>
-        <div class="table-wrap">
-          <table class="reports">
-            <thead>
-              <tr><th scope="col">Version</th><th scope="col">Build</th><th scope="col">Generated</th><th scope="col" class="num">Components</th><th scope="col" class="center">CycloneDX JSON</th><th scope="col" class="center">PDF report</th><th scope="col" class="verify"><span class="sr-only">SHA-256 checksums</span></th></tr>
-            </thead>
-            <tbody>
-<!-- project:pdc-docker-deployment -->
-            <tr>
-              <td><span class="version">11.0.0.0</span><span class="latest">Latest</span></td>
-              <td class="build">c99927d</td>
-              <td class="date">2026-05-28</td>
-              <td class="num">8,850</td>
-              <td class="center"><a class="btn btn-json" href="https://raw.githubusercontent.com/pentaho/oss-reports/main/reports/pentaho-catalog/sbom-pdc-docker-deployment-release-release-v11.0.0-c99927d.zip" aria-label="Download CycloneDX JSON for 11.0.0.0 build c99927d"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v3h16v-3"/></svg>ZIP <small>19.5 MB</small></a></td>
-              <td class="center"><a class="btn btn-pdf" href="https://raw.githubusercontent.com/pentaho/oss-reports/main/reports/pentaho-catalog/sbom-pdc-docker-deployment-release-release-v11.0.0-c99927d.pdf" aria-label="Download PDF report for 11.0.0.0 build c99927d"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13h6M9 17h6"/></svg>PDF <small>1.7 MB</small></a></td>
-              <td class="verify"><button type="button" class="sha-btn" popovertarget="sha-cc664afcdafd" style="anchor-name: --sha-cc664afcdafd" title="SHA-256 checksums" aria-label="SHA-256 checksums for 11.0.0.0 build c99927d"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></button><div class="sha-pop" id="sha-cc664afcdafd" popover style="position-anchor: --sha-cc664afcdafd"><p class="sha-title">SHA-256 &middot; 11.0.0.0 build c99927d</p><dl><dt>CycloneDX ZIP</dt><dd><code>61e9c552ee492af2fe02093fa09c940d44f35fc97e8e7e0f222c626f81a4c0b6</code><button type="button" class="copy" data-copy="61e9c552ee492af2fe02093fa09c940d44f35fc97e8e7e0f222c626f81a4c0b6" aria-label="Copy CycloneDX ZIP SHA-256">Copy</button></dd><dt>PDF report</dt><dd><code>7b4773cfd0d1ffb1c3f0c2f4c8cdbe04f7a4cf18db7777e6acc2d07f6efc521d</code><button type="button" class="copy" data-copy="7b4773cfd0d1ffb1c3f0c2f4c8cdbe04f7a4cf18db7777e6acc2d07f6efc521d" aria-label="Copy PDF report SHA-256">Copy</button></dd></dl><p class="sha-hint">Verify a download with <code>shasum -a 256 &lt;file&gt;</code></p></div></td>
-            </tr>
-<!-- /project:pdc-docker-deployment -->
-            </tbody>
-          </table>
-        </div>
-      </section>
-
       <h2 class="section-title" id="formats">Report formats</h2>
       <p class="section-lead">Both formats are generated from the same validated SBOM by the Pentaho security pipeline.</p>
       <div class="grid-2">
@@ -385,13 +435,13 @@
           <h3>CycloneDX JSON</h3>
           <p>A <code>.zip</code> archive containing a <a href="https://cyclonedx.org/specification/overview/">CycloneDX 1.6</a> JSON document with:</p>
           <ul>
-            <li>Complete component inventory with <a href="https://github.com/package-url/purl-spec">Package URLs</a></li>
+            <li>Complete component inventory with <a href="https://packageurl.org/">Package URLs</a></li>
             <li>SPDX license identifiers with full license texts</li>
             <li>License evidence and the concluded license per component</li>
             <li>Snippet-scanned JavaScript libraries with copyright headers</li>
             <li>SHA-256 hashes for integrity verification</li>
           </ul>
-          <p>Open it with the <a href="https://github.com/CycloneDX/cyclonedx-cli">CycloneDX CLI</a>, <a href="https://dependencytrack.org/">Dependency-Track</a> or any JSON viewer.</p>
+          <p>Open it with any <a href="https://cyclonedx.org/tool-center/">CycloneDX tool</a>, <a href="https://dependencytrack.org/">Dependency-Track</a> or any JSON viewer.</p>
         </section>
         <section class="card info">
           <span class="kicker">Human-readable</span>
@@ -473,7 +523,6 @@ sbom-{build-name}-{version}.pdf</pre>
   <footer class="footer">
     <div class="container">
       <span>&copy; 2026 Pentaho Canada Inc. All rights reserved.</span>
-      <span><a href="https://github.com/pentaho/oss-reports">Source on GitHub</a> &middot; Site content licensed under the <a href="LICENSE">Business Source License 1.1</a></span>
     </div>
   </footer>
 </body>

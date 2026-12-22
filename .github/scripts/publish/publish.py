@@ -328,6 +328,10 @@ def prepare(gh, run_id: int, root: Path = REPO_ROOT, project: str | None = None,
                 "sbom_sha256": sbom_sha,
             },
         }
+        match = re.match(cfg.get("version_pattern") or DEFAULT_VERSION_PATTERN, build_number)
+        variant = match and match.groupdict().get("variant")
+        if variant:
+            release["variant"] = variant.title()
         releases.append(release)
         index = root / "index.html"
         html = site_render.render_index(index.read_text(encoding="utf-8"), releases)
