@@ -79,6 +79,21 @@ class TestOrderingAndLatest(unittest.TestCase):
         latest = site.latest_keys(rels)
         self.assertEqual(sorted(k[1] for k in latest), ["10.2.0.10", "11.0.0.3"])
 
+    def test_single_latest_outside_multi_line_products(self):
+        key = "pdi-openlineage-plugin-ee"
+        rels = [_rel(project=key, version="0.8.0", build="377"),
+                _rel(project=key, version="0.7.1", build="353")]
+        self.assertEqual(site.latest_keys(rels), {(key, "0.8.0", "377")})
+
+    def test_variants_of_a_build_share_latest_and_are_labelled(self):
+        rels = [_rel(variant=v, zip={"path": f"{v}.zip", "size": 1, "sha256": "a" * 64})
+                for v in ("Classic", "Full")]
+        out = site.render_index(_HTML, rels)
+        self.assertEqual(out.count('<span class="latest">'), 2)
+        for v in ("Classic", "Full"):
+            self.assertIn(f'<span class="variant">{v}</span>', out)
+            self.assertIn(f"Download PDF report for 11.0.0.3 build 312 {v}", out)
+
     def test_latest_is_per_project(self):
         rels = [_rel(version="0.7.1", build="353"),
                 _rel(project="pdi-openlineage-plugin-ee", version="0.7.0", build="292")]

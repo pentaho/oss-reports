@@ -55,7 +55,7 @@ The workflow uses the `SECURITYSCAN_GITHUB_API_KEY` secret (actions read on pdia
 
 ### Editing the site by hand
 
-Never edit the release rows of `index.html` directly: edit `releases.json` and run `python3 .github/scripts/publish/site_render.py`. Rows are ordered newest first and the `Latest` badge marks the newest release of each release line (first two version segments); the hero counts are recomputed. The `Tests` workflow fails a pull request whose `index.html` does not match `releases.json`. Everything outside the `<!-- project:{key} -->` markers and the hero counts is plain hand-maintained HTML.
+Never edit the release rows of `index.html` directly: edit `releases.json` and run `python3 .github/scripts/publish/site_render.py`. Rows are ordered newest first. The `Latest` badge marks the newest release of each product (of each major version for the suite and container images); the hero counts are recomputed. The `Tests` workflow fails a pull request whose `index.html` does not match `releases.json`. Everything outside the `<!-- project:{key} -->` markers and the hero counts is plain hand-maintained HTML.
 
 ### Tests
 

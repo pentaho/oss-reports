@@ -50,8 +50,7 @@ class TestRouteProject(unittest.TestCase):
             "pdia-containers-10.2": "pdia-containers",
             "pdi-openlineage-plugin-ee-release-0.7": "pdi-openlineage-plugin-ee",
             "pdi-openlineage-plugin-ee-main": "pdi-openlineage-plugin-ee",
-            "pdc-docker-deployment-release": "pdc-docker-deployment",
-            "pdc-docker-deployment": "pdc-docker-deployment",
+            "pdc-ga": "pdc-ga",
             "pdi-plugin-salesforce-ee-main": "pdi-plugin-salesforce-ee",
             "pentaho-app-shell-master": "pentaho-app-shell",
             "semantic-model-editor-main": "semantic-model-editor",
@@ -83,9 +82,9 @@ class TestDeriveRelease(unittest.TestCase):
                          ("0.7.1", "353"))
 
     def test_pdc_pattern_and_padding(self):
-        self.assertEqual(publish.derive_release("release-v11.0.0-c99927d",
-                                                PROJECTS["pdc-docker-deployment"]),
-                         ("11.0.0.0", "c99927d"))
+        self.assertEqual(publish.derive_release("v11.0.0-aeb3401-full+2546af25650b",
+                                                PROJECTS["pdc-ga"]),
+                         ("11.0.0.0", "aeb3401"))
 
     def test_no_match_fails_with_hint(self):
         with self.assertRaisesRegex(ValueError, "--version"):
@@ -248,6 +247,22 @@ class _Prepare(unittest.TestCase):
         return publish.prepare(gh, 42, root=self.root, **kw)
 
 
+class TestPrepareVariant(_Prepare):
+    build_name, build_number = "pdc-ga", "v11.0.2-abc1234-classic+0123456789ab"
+
+    def test_edition_is_saved_and_rendered(self):
+        for edition in ("classic", "full"):
+            with self.subTest(edition):
+                self.build_number = f"v11.0.2-abc1234-{edition}+0123456789ab"
+                self.setUp()
+                rel = self.prepare(self.fake())["release"]
+                label = edition.title()
+                self.assertEqual(rel["variant"], label)
+                self.assertIn(rel, site_render.load_releases(self.root / "releases.json"))
+                self.assertIn(f"Download PDF report for 11.0.2.0 build abc1234 {label}",
+                              (self.root / "index.html").read_text())
+
+
 class TestPrepareWithManifest(_Prepare):
     def test_build_artifact_nodes_are_not_components(self):
         """pdia-security's graph layer (pdia:role=artifact) is not counted."""
@@ -271,6 +286,7 @@ class TestPrepareWithManifest(_Prepare):
         self.assertEqual(pdf_path.read_bytes(), _PDF)
 
         rel = result["release"]
+        self.assertNotIn("variant", rel)
         self.assertEqual((rel["project"], rel["version"], rel["build"], rel["date"],
                           rel["components"]),
                          ("pdia", "11.0.0.4", "330", "2026-10-20", 3))

@@ -5,7 +5,8 @@ releases.json is the source of truth for every published CycloneDX release.
 Each product table body in index.html is delimited by
 ``<!-- project:{key} -->`` / ``<!-- /project:{key} -->`` markers; everything
 between them is regenerated (newest first, ``Latest`` badge on the newest
-release of each release line), as are the hero's product and release counts.
+release of each product, or of each major line for the suite and containers),
+as are the hero's product and release counts.
 The rest of index.html is hand-maintained.
 
 Usage: site_render.py [--check]   (--check fails if index.html is out of date)
@@ -24,6 +25,8 @@ REQUIRED_FIELDS = ("project", "version", "build", "date", "components", "zip", "
 # Release files are not deployed to Pages; they are served from the repository.
 RAW_BASE = "https://raw.githubusercontent.com/pentaho/oss-reports/main/"
 _SHA256_RE = re.compile(r"[0-9a-f]{64}")
+# These maintain several major versions side by side; every other product has one "Latest".
+MULTI_LINE_PROJECTS = {"pdia", "pdia-containers"}
 
 _ZIP_ICON = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
              'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
@@ -42,8 +45,8 @@ def version_key(value: str) -> tuple:
     return tuple((1, int(p), "") if p.isdigit() else (0, 0, p) for p in parts)
 
 
-def release_line(version: str) -> str:
-    return ".".join(str(version).split(".")[:2])
+def release_line(project: str, version: str) -> str:
+    return str(version).split(".")[0] if project in MULTI_LINE_PROJECTS else ""
 
 
 def _sort_key(rel: dict) -> tuple:
@@ -57,10 +60,12 @@ def sort_releases(releases: list) -> list:
 def latest_keys(releases: list) -> set:
     newest: dict = {}
     for rel in releases:
-        line = (rel["project"], release_line(rel["version"]))
-        if line not in newest or _sort_key(rel) > _sort_key(newest[line]):
-            newest[line] = rel
-    return {(r["project"], r["version"], r["build"]) for r in newest.values()}
+        line = (rel["project"], release_line(rel["project"], rel["version"]))
+        if line not in newest or _sort_key(rel) > newest[line]:
+            newest[line] = _sort_key(rel)
+    # Variants of the same build (e.g. Classic and Full) share the badge.
+    return {(r["project"], r["version"], r["build"]) for r in releases
+            if _sort_key(r) == newest[(r["project"], release_line(r["project"], r["version"]))]}
 
 
 def human_size(size: int) -> str:
@@ -123,6 +128,9 @@ def _row(rel: dict, latest: bool) -> str:
     e = lambda v: html.escape(str(v), quote=True)  # noqa: E731
     label = f"{e(rel['version'])} build {e(rel['build'])}"
     badge = '<span class="latest">Latest</span>' if latest else ""
+    if rel.get("variant"):
+        label += f" {e(rel['variant'])}"
+        badge = f'<span class="variant">{e(rel["variant"])}</span>{badge}'
     return (
         "            <tr>\n"
         f'              <td><span class="version">{e(rel["version"])}</span>{badge}</td>\n'

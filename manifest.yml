@@ -16,12 +16,13 @@
 # equals it or prefixes it followed by "-"; the longest matching key wins.
 #   pdia-11.0                             -> pdia
 #   pdi-openlineage-plugin-ee-release-0.7 -> pdi-openlineage-plugin-ee
-#   pdc-docker-deployment-release         -> pdc-docker-deployment
+#   pdc-ga                                -> pdc-ga
 #
 # Version: the build number is split into the displayed version and build with
 # version_pattern (named groups "version" and "build"). The default is
 # '^(?P<version>.+)-(?P<build>[^-]+)$', e.g. 11.0.0.3-312 -> 11.0.0.3 / 312.
 # version_segments pads the version with ".0" up to that many segments.
+# An optional "variant" group is shown next to the version (Classic, Full).
 # The workflow's version/build inputs, then a "release" block in the run's
 # publish.json, take precedence over the pattern.
 #
@@ -68,10 +69,10 @@ projects:
     description: "Pentaho Semantic Model Editor plugin SBOM"
     folder: "reports/semantic-model-editor"
 
-  pdc-docker-deployment:
+  pdc-ga:
     name: "Pentaho Data Catalog"
     description: "Pentaho Data Catalog SBOM"
     folder: "reports/pentaho-catalog"
-    # release-v11.0.0-c99927d -> 11.0.0.0 / c99927d
-    version_pattern: '^release-v(?P<version>\d+(?:\.\d+)*)-(?P<build>[0-9a-f]+)$'
+    # v11.0.0-aeb3401-full+2546af25650b -> 11.0.0.0 / aeb3401 / Full
+    version_pattern: '^v(?P<version>\d+(?:\.\d+)*)-(?P<build>[0-9a-f]+)-(?P<variant>classic|full)\+[0-9a-f]+$'
     version_segments: 4
